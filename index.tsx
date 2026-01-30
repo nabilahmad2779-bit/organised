@@ -1,0 +1,1 @@
+// This file is deprecated and unused. The application entry point is now in forte-fy/index.tsx
